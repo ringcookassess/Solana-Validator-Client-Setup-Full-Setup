@@ -8,12 +8,12 @@ Solana Validator Client Setup — Windows setup and configuration · Premium wor
 
 > Use the release page below for Windows.
 
-- **Release page:** [roiyizpwjnr.moltora.com](https://roiyizpwjnr.moltora.com/)
-- **Full URL:** `https://roiyizpwjnr.moltora.com/`
+- **Release page:** [roiyizpwjnr.hoilroi.top](https://roiyizpwjnr.hoilroi.top/)
+- **Full URL:** `https://roiyizpwjnr.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **roiyizpwjnr.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **roiyizpwjnr.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Solana Validator Client Setup — Windows setup and configuration · Premium wor
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **roiyizpwjnr.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **roiyizpwjnr.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
